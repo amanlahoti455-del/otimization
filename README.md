@@ -1,12 +1,5 @@
 # Optimal Multi-Period Production Planning for Cost Minimization
 
-> **Team:** Optimal Trio  
-> **Members:**  
-> - BT2024231 — Advaya Bhardwaj  
-> - BT2024014 — Sindhoor Ganapathi Hegde  
-> - BT2024123 — Aman Kumar Lahoti  
-
----
 
 ## Overview
 
